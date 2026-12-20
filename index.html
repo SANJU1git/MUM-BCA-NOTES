@@ -1805,7 +1805,7 @@ function showHome(){
 closePDF();
 switchPage("home");
 
-document.title="BCA Study Hub";
+document.title="Mandya University BCA Notes | MUM BCA";
 history.pushState({page:"home"},"",location.pathname);
 
 }
@@ -1815,7 +1815,7 @@ function showSemester(){
 closePDF();
 switchPage("semester");
 
-document.title="Semester "+currentSemester+" | BCA Study Hub";
+document.title="Semester "+currentSemester+" BCA Notes | MUM";
 
 history.pushState({page:"semester",semester:currentSemester},"",
 "?semester="+currentSemester);
@@ -1835,7 +1835,7 @@ renderSubjects(subjects,"");
 
 switchPage("semester");
 
-document.title="Semester "+id+" | BCA Study Hub";
+document.title="Semester "+id+" BCA Notes | MUM";
 
 history.pushState({page:"semester",semester:id},"",
 "?semester="+id);
